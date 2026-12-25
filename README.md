@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Bilal Mohamed</h1>
-<h3 align="center">Data Analyst</h3>
+<h3 align="center">Analytics Engineer</h3>
 
 <img align="right" alt="Coding" style="border-radius:100px;" width="400" src="/tech.gif"/>
 
